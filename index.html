@@ -6,337 +6,344 @@
 <title>Fanwood Dental Group | Family Dentist in Fanwood, NJ</title>
 <meta name="description" content="Fanwood Dental Group is a family dental practice at 69 S Martine Ave in Fanwood, NJ. Cleanings, crowns, implants, Invisalign and cosmetic care for the whole family. Now welcoming new patients.">
 <meta property="og:title" content="Fanwood Dental Group | Family Dentist in Fanwood, NJ">
-<meta property="og:description" content="Hometown family dentistry on South Martine Avenue. Now welcoming new patients.">
+<meta property="og:description" content="Family dentistry on South Martine Avenue. Now welcoming new patients.">
 <meta property="og:image" content="assets/hero-operatory.webp">
-<link rel="preconnect" href="https://api.fontshare.com">
-<link href="https://api.fontshare.com/v2/css?f[]=gambetta@400,500,600,400i&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="assets/hero-operatory.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/hero-operatory.webp" fetchpriority="high">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Dentist","name":"Fanwood Dental Group","telephone":"+1-908-889-2242","address":{"@type":"PostalAddress","streetAddress":"69 S Martine Ave","addressLocality":"Fanwood","addressRegion":"NJ","postalCode":"07023","addressCountry":"US"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Wednesday"],"opens":"08:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Tuesday","opens":"08:30","closes":"17:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"08:30","closes":"16:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:00","closes":"12:00"}],"employee":{"@type":"Person","name":"Dr. Fred Leahy, DDS"}}
 </script>
 <style>
 :root{
-  --ivory:#F6F2EA; --paper:#FBF9F4; --ink:#1D2623; --muted:#5D6762; --line:#DDD6C8;
-  --sage:#3F5A4E; --sage-deep:#2C4238; --sage-soft:#E4EAE3; --oak:#A87B4F;
-  --display:'Gambetta', 'Iowan Old Style', Georgia, serif;
-  --body:'Satoshi', 'Helvetica Neue', Arial, sans-serif;
-  --wrap:min(1200px, 100% - clamp(2.5rem, 6vw, 6rem));
+  --bg:#f7f4ee; --card:#fdfbf7; --raised:#efe9df;
+  --text:#1f1b16; --text-2:#5e554a; --muted:#7b7266;
+  --line:rgba(31,27,22,.09); --line-2:rgba(31,27,22,.16);
+  --accent:#1f4a6b; --accent-ink:#173a55; --open:#2f7d4f;
+  --sans:'Instrument Sans', 'Helvetica Neue', Arial, sans-serif;
+  --serif:'Newsreader', Georgia, serif;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+  --wrap:min(1200px, 100% - 48px);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:var(--body);color:var(--ink);background:var(--ivory);font-size:1rem;line-height:1.6;-webkit-font-smoothing:antialiased}
+body{font-family:var(--sans);color:var(--text);background:var(--bg);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
 a{color:inherit}
 .wrap{width:var(--wrap);margin-inline:auto}
-.eyebrow{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sage);font-weight:600}
-h1,h2,h3{font-family:var(--display);font-weight:500;letter-spacing:-.01em;line-height:1.08}
-h2{font-size:clamp(2rem,3.6vw,3rem)}
-.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.95rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;text-decoration:none;transition:background .25s,color .25s,border-color .25s;border:1.5px solid transparent;cursor:pointer;font-family:var(--body)}
-.btn-primary{background:var(--sage);color:#fff}
-.btn-primary:hover{background:var(--sage-deep)}
-.btn-ghost{border-color:var(--ink);color:var(--ink);background:transparent}
-.btn-ghost:hover{background:var(--ink);color:var(--ivory)}
-:focus-visible{outline:2px solid var(--oak);outline-offset:3px}
+h1,h2,h3{font-weight:500;line-height:1.1}
+h2{font-family:var(--serif);font-size:clamp(32px,3.6vw,44px);letter-spacing:-.015em;font-weight:400}
+h3{font-size:18px}
+.kicker{font-size:14px;color:var(--accent);font-weight:500;margin-bottom:12px;display:block}
+.btn{display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 20px;border-radius:8px;font-weight:500;font-size:15px;text-decoration:none;border:1px solid transparent;cursor:pointer;font-family:var(--sans);transition:background-color 160ms var(--ease),border-color 160ms var(--ease),color 160ms var(--ease)}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-ink)}
+.btn-secondary{background:var(--card);border-color:var(--line-2);color:var(--text)}
+.btn-secondary:hover{border-color:var(--text-2)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--open);display:inline-block;flex:none}
+.dot.closed{background:var(--muted)}
+.tnum{font-variant-numeric:tabular-nums}
 
-/* concept ribbon */
-.concept{background:var(--ink);color:#CFC8BA;font-size:.78rem;text-align:center;padding:.5rem 1rem;letter-spacing:.04em}
-.concept b{color:#fff;font-weight:600}
+/* concept note */
+.concept{background:var(--text);color:#cfc7b9;font-size:13px;text-align:center;padding:8px 16px}
 
-/* top bar */
-.util{border-bottom:1px solid var(--line);font-size:.85rem;color:var(--muted)}
-.util .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.6rem 0;flex-wrap:wrap}
-.util a{text-decoration:none}
-.util .open{color:var(--sage);font-weight:600}
+/* header */
+header.nav{position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:32px}
+.brand{text-decoration:none;font-weight:600;font-size:18px;letter-spacing:-.01em}
+.brand span{font-weight:400;color:var(--muted)}
+.nav ul{display:flex;gap:28px;list-style:none;font-size:15px}
+.nav ul a{text-decoration:none;color:var(--text-2);transition:color 160ms var(--ease)}
+.nav ul a:hover{color:var(--text)}
+.nav .actions{display:flex;gap:20px;align-items:center}
+.nav .phone{text-decoration:none;font-size:15px;font-weight:500}
+.nav .btn{height:40px;padding:0 16px;font-size:14px}
+@media (max-width:980px){.nav ul{display:none}}
+@media (max-width:620px){.nav .phone{display:none}}
 
-header.nav{position:sticky;top:0;z-index:40;background:rgba(246,242,234,.92);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
-header.nav.scrolled{border-color:var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:1.1rem 0;gap:2rem}
-.brand{text-decoration:none;display:flex;flex-direction:column;line-height:1}
-.brand .name{font-family:var(--display);font-size:1.55rem;font-weight:500}
-.brand .sub{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:.35rem}
-.nav ul{display:flex;gap:2rem;list-style:none;font-size:.92rem}
-.nav ul a{text-decoration:none;color:var(--ink);opacity:.8}
-.nav ul a:hover{opacity:1}
-.nav .actions{display:flex;gap:.75rem;align-items:center}
-.nav .phone{font-weight:600;text-decoration:none;font-size:.95rem}
-@media (max-width:980px){.nav ul{display:none}.nav .phone{display:none}}
+/* hero scene */
+.hero{position:relative;min-height:min(78vh,720px);display:flex;align-items:center;overflow:hidden;background:#efe6d8}
+.hero picture,.hero>img{position:absolute;inset:0}
+.hero>img{width:100%;height:100%;object-fit:cover;object-position:62% 50%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(247,244,238,.97) 0%,rgba(247,244,238,.9) 30%,rgba(247,244,238,.35) 52%,rgba(247,244,238,0) 66%)}
+.hero .wrap{position:relative;z-index:1;padding:96px 0 120px}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(40px,5.6vw,72px);line-height:1.04;letter-spacing:-.025em;max-width:13ch}
+.hero p{font-size:19px;line-height:1.55;color:var(--text-2);max-width:30rem;margin-top:20px}
+.hero .ctas{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
 
-/* hero */
-.hero{position:relative;padding:clamp(2.5rem,5vw,4.5rem) 0 0}
-.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:end}
-.hero h1{font-size:clamp(2.8rem,6.2vw,5.6rem);margin:1.1rem 0 1.4rem}
-.hero h1 em{font-style:italic;color:var(--sage)}
-.hero p.lede{font-size:1.12rem;color:var(--muted);max-width:34ch}
-.hero .ctas{display:flex;gap:.8rem;margin-top:2rem;flex-wrap:wrap}
-.hero .facts{display:flex;gap:2.2rem;margin-top:3rem;padding-top:1.6rem;border-top:1px solid var(--line);flex-wrap:wrap}
-.hero .facts div{font-size:.85rem;color:var(--muted)}
-.hero .facts strong{display:block;font-family:var(--display);font-size:1.5rem;font-weight:500;color:var(--ink)}
-.hero-media{position:relative;border-radius:220px 220px 6px 6px;overflow:hidden;aspect-ratio:4/5}
-.hero-media img{width:100%;height:100%;object-fit:cover;object-position:35% center}
-.hero-tag{position:absolute;left:1.2rem;bottom:2.2rem;background:var(--paper);padding:1rem 1.2rem;border-radius:6px;box-shadow:0 12px 30px rgba(29,38,35,.12);font-size:.85rem;max-width:230px}
-.hero-tag b{display:block;font-family:var(--display);font-size:1.1rem;font-weight:500}
-@media (max-width:880px){.hero-grid{grid-template-columns:1fr}.hero-media{aspect-ratio:1/1;border-radius:160px 160px 6px 6px}.hero-tag{left:1rem;bottom:1rem;padding:.7rem .9rem;font-size:.78rem}}
+/* today card */
+.today{position:relative;z-index:2;margin-top:-64px}
+.today .card{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 24px rgba(31,27,22,.06);display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr}
+.today .cell{padding:24px;border-left:1px solid var(--line)}
+.today .cell:first-child{border-left:0}
+.today .lbl{font-size:13px;color:var(--muted);margin-bottom:6px}
+.today .val{font-size:16px;font-weight:500}
+.today .status{display:flex;align-items:center;gap:8px;font-size:16px;font-weight:500}
+.today .sub{font-size:14px;color:var(--text-2);margin-top:4px}
+@media (max-width:900px){.today .card{grid-template-columns:1fr 1fr}.today .cell:nth-child(3){border-left:0}.today .cell:nth-child(n+3){border-top:1px solid var(--line)}}
+@media (max-width:520px){.today .card{grid-template-columns:1fr}.today .cell{border-left:0;border-top:1px solid var(--line);padding:16px 20px}.today .cell:first-child{border-top:0}}
 
-/* band */
-.band{margin-top:clamp(3.5rem,7vw,6rem);background:var(--sage-deep);color:#E8ECE6}
-.band .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.1)}
-.band .cell{background:var(--sage-deep);padding:1.6rem 1.4rem}
-.band .k{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;opacity:.7}
-.band .v{font-family:var(--display);font-size:1.25rem;margin-top:.35rem}
-@media (max-width:820px){.band .wrap{grid-template-columns:1fr 1fr}}
-
-section{padding:clamp(4rem,9vw,7.5rem) 0}
+section{padding:96px 0}
 
 /* welcome */
-.welcome .grid{display:grid;grid-template-columns:5fr 6fr;gap:clamp(2rem,6vw,6rem);align-items:center}
-.welcome img{border-radius:6px;aspect-ratio:4/3;object-fit:cover;width:100%}
-.welcome h2{margin:1rem 0 1.4rem}
-.welcome p{color:var(--muted);max-width:52ch;margin-bottom:1rem}
-.welcome .sig{font-family:var(--display);font-style:italic;font-size:1.3rem;color:var(--ink);margin-top:1.5rem}
-@media (max-width:880px){.welcome .grid{grid-template-columns:1fr}}
+.welcome .grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.welcome img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%;height:auto}
+.welcome h2{margin-bottom:20px;max-width:16ch}
+.welcome p{color:var(--text-2);max-width:52ch;margin-bottom:16px}
+@media (max-width:880px){.welcome .grid{grid-template-columns:1fr;gap:32px}}
 
 /* services */
-.services{background:var(--paper);border-block:1px solid var(--line)}
-.services .head{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:3rem;flex-wrap:wrap}
-.services .head p{color:var(--muted);max-width:42ch}
-.svc{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
-.svc a{display:block;padding:2rem 1.8rem 2.2rem 0;border-bottom:1px solid var(--line);text-decoration:none;position:relative;transition:background .25s}
-.svc a:not(:nth-child(3n)){border-right:1px solid var(--line)}
-.svc a:not(:nth-child(3n+1)){padding-left:1.8rem}
-.svc .n{font-size:.75rem;color:var(--oak);font-weight:600;letter-spacing:.1em}
-.svc h3{font-size:1.55rem;margin:.6rem 0 .5rem}
-.svc p{font-size:.93rem;color:var(--muted);max-width:34ch}
-.svc .arrow{position:absolute;right:1.6rem;top:2rem;opacity:0;transform:translateX(-6px);transition:.25s;color:var(--sage)}
-.svc a:hover .arrow{opacity:1;transform:none}
-.svc a:hover h3{color:var(--sage)}
-@media (max-width:880px){.svc{grid-template-columns:1fr}.svc a{padding:1.6rem 0!important;border-right:0!important}}
+.services{background:var(--card);border-block:1px solid var(--line)}
+.services .grid{display:grid;grid-template-columns:5fr 7fr;gap:64px}
+.services .intro p{color:var(--text-2);margin-top:16px;max-width:38ch}
+.feature{margin-top:32px;border-radius:12px;overflow:hidden;background:var(--raised)}
+.feature img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.feature div{padding:20px}
+.feature b{font-weight:500;display:block}
+.feature span{font-size:14px;color:var(--text-2)}
+.svc{list-style:none;border-top:1px solid var(--line)}
+.svc li a{display:grid;grid-template-columns:1fr auto;gap:4px 24px;padding:20px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.svc h3{font-size:19px;font-weight:500;transition:color 160ms var(--ease)}
+.svc p{grid-column:1;font-size:15px;color:var(--text-2)}
+.svc svg{grid-row:1/3;grid-column:2;align-self:center;color:var(--muted);transition:color 160ms var(--ease),transform 160ms var(--ease)}
+.svc li a:hover h3{color:var(--accent)}
+.svc li a:hover svg{color:var(--accent);transform:translateX(2px)}
+@media (max-width:880px){.services .grid{grid-template-columns:1fr;gap:32px}}
 
 /* doctor */
-.doctor .grid{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(2rem,6vw,6rem);align-items:start}
-.portrait{background:var(--sage-deep);color:#fff;border-radius:6px;aspect-ratio:1/1;position:sticky;top:7rem;display:flex;flex-direction:column;justify-content:flex-end;padding:2rem;position:relative;overflow:hidden}
-.portrait::before{content:"FL";position:absolute;top:1.2rem;right:1.6rem;font-family:var(--display);font-size:9rem;line-height:1;color:rgba(255,255,255,.08)}
-.portrait .note{font-size:.8rem;color:#B9C7BE;letter-spacing:.06em}
-.portrait .who{font-family:var(--display);font-size:2rem;margin-top:.3rem}
-.doctor h2{margin:1rem 0 1.4rem}
-.doctor p{color:var(--muted);margin-bottom:1rem;max-width:56ch}
-.creds{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem 2rem;margin:2rem 0;padding:1.6rem 0;border-block:1px solid var(--line)}
-.creds div{font-size:.9rem}
-.creds b{display:block;font-weight:600;color:var(--ink)}
-.creds span{color:var(--muted)}
-.next{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:1.4rem 1.6rem;margin-top:1.4rem}
-.next .eyebrow{color:var(--oak)}
-.next p{margin:.4rem 0 0}
-@media (max-width:880px){.doctor .grid{grid-template-columns:1fr}.portrait{aspect-ratio:auto;min-height:220px;position:relative;top:0}}
+.doctor .grid{display:grid;grid-template-columns:7fr 5fr;gap:64px;align-items:start}
+.doctor h2{margin-bottom:24px;max-width:18ch}
+.doctor p{color:var(--text-2);margin-bottom:16px;max-width:58ch}
+.doctor .sign{font-family:var(--serif);font-size:22px;color:var(--text);margin-top:24px}
+.doctor .sign span{display:block;font-family:var(--sans);font-size:14px;color:var(--muted)}
+.creds{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:8px 24px}
+.creds div{padding:16px 0;border-bottom:1px solid var(--line)}
+.creds div:last-child{border-bottom:0}
+.creds b{display:block;font-weight:500;font-size:15px}
+.creds span{color:var(--text-2);font-size:14px}
+.team-note{margin-top:16px;padding:20px 24px;border-radius:16px;background:var(--raised)}
+.team-note b{font-weight:500;display:block;margin-bottom:4px}
+.team-note p{font-size:15px;color:var(--text-2);margin:0}
+@media (max-width:880px){.doctor .grid{grid-template-columns:1fr;gap:32px}}
 
-/* full bleed */
-.bleed{padding:0;position:relative}
-.bleed img{width:100%;height:clamp(320px,52vw,620px);object-fit:cover}
-.bleed blockquote{position:absolute;right:max(1.5rem,calc((100% - 1200px)/2));bottom:2.5rem;background:var(--paper);padding:2rem 2.2rem;max-width:440px;border-radius:6px}
-.bleed blockquote p{font-family:var(--display);font-size:1.45rem;line-height:1.3}
-.bleed blockquote cite{display:block;margin-top:1rem;font-style:normal;font-size:.85rem;color:var(--muted)}
-@media (max-width:700px){.bleed blockquote{position:static;margin:-3rem 1.25rem 0;position:relative}}
+/* quote */
+.quote{padding:0 0 96px}
+.quote figure{border-top:1px solid var(--line-2);padding-top:48px;display:grid;grid-template-columns:5fr 7fr;gap:64px}
+.quote .who{font-size:14px;color:var(--muted)}
+.quote .who b{display:block;font-weight:500;color:var(--text);font-size:16px}
+.quote blockquote{font-family:var(--serif);font-size:clamp(26px,2.8vw,36px);line-height:1.25;letter-spacing:-.01em}
+@media (max-width:880px){.quote figure{grid-template-columns:1fr;gap:16px}.quote blockquote{order:-1}}
 
 /* new patients */
-.np .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,6rem)}
-.steps{list-style:none;counter-reset:s;margin-top:2rem}
-.steps li{counter-increment:s;display:grid;grid-template-columns:3rem 1fr;padding:1.3rem 0;border-top:1px solid var(--line)}
-.steps li::before{content:"0" counter(s);font-family:var(--display);font-size:1.3rem;color:var(--oak)}
-.steps b{display:block;font-size:1.05rem}
-.steps span{color:var(--muted);font-size:.94rem}
-.ins{background:var(--sage-deep);color:#E8ECE6;border-radius:6px;padding:2.4rem}
-.ins h3{font-size:1.8rem;margin-bottom:.6rem;color:#fff}
-.ins p{opacity:.8;font-size:.95rem}
-.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.6rem 0}
-.chips span{border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:.4rem .9rem;font-size:.85rem}
-.ins .btn{background:var(--ivory);color:var(--ink);margin-top:.6rem}
-@media (max-width:880px){.np .grid{grid-template-columns:1fr}}
+.np{background:var(--card);border-block:1px solid var(--line)}
+.np .grid{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.steps{list-style:none;margin-top:32px}
+.steps li{display:grid;grid-template-columns:40px 1fr;padding:20px 0;border-top:1px solid var(--line)}
+.steps .n{font-size:14px;color:var(--muted);padding-top:2px}
+.steps b{display:block;font-weight:500;font-size:17px}
+.steps span{color:var(--text-2);font-size:15px}
+.ins{border:1px solid var(--line);border-radius:16px;padding:32px;background:var(--bg)}
+.ins h3{font-family:var(--serif);font-weight:400;font-size:28px;margin-bottom:12px}
+.ins p{color:var(--text-2);font-size:15px}
+.ins ul{list-style:none;margin:24px 0;border-top:1px solid var(--line)}
+.ins li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.ins li span{color:var(--muted);font-size:14px}
+@media (max-width:880px){.np .grid{grid-template-columns:1fr;gap:40px}}
 
 /* booking */
-.book{background:var(--paper);border-top:1px solid var(--line)}
-.book .grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(2rem,6vw,6rem)}
-.book p.sub{color:var(--muted);margin-top:1rem;max-width:40ch}
-form{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.book .grid{display:grid;grid-template-columns:5fr 7fr;gap:64px}
+.book p.sub{color:var(--text-2);margin-top:16px;max-width:40ch}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:32px}
 form .full{grid-column:1/-1}
-label{font-size:.8rem;font-weight:600;letter-spacing:.04em;display:block;margin-bottom:.35rem}
-input,select,textarea{width:100%;font:inherit;padding:.85rem 1rem;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink)}
-input:focus,select:focus,textarea:focus{outline:2px solid var(--sage);border-color:transparent}
-.fine{font-size:.78rem;color:var(--muted)}
-.ok{display:none;background:var(--sage-soft);color:var(--sage-deep);padding:1rem;border-radius:6px;font-size:.92rem}
-@media (max-width:880px){.book .grid{grid-template-columns:1fr}form{grid-template-columns:1fr}}
+label{font-size:14px;font-weight:500;display:block;margin-bottom:6px}
+input,select{width:100%;font:inherit;font-size:15px;height:44px;padding:0 12px;border:1px solid var(--line-2);border-radius:8px;background:#fff;color:var(--text)}
+input:focus,select:focus{outline:2px solid var(--accent);outline-offset:0;border-color:transparent}
+.fine{font-size:13px;color:var(--muted)}
+.ok{display:none;background:var(--raised);padding:16px;border-radius:8px;font-size:15px}
+@media (max-width:880px){.book .grid{grid-template-columns:1fr;gap:32px}form{grid-template-columns:1fr;padding:24px}}
 
 /* visit */
-.visit .grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:3rem}
-.visit h3{font-size:1.3rem;margin-bottom:1rem}
-.hours{width:100%;border-collapse:collapse;font-size:.94rem}
-.hours td{padding:.5rem 0;border-bottom:1px solid var(--line)}
-.hours td:last-child{text-align:right;color:var(--muted)}
-.hours tr.closed td:last-child{color:#9A8F80}
-.visit address{font-style:normal;color:var(--muted);line-height:1.8}
-.visit address b{color:var(--ink);font-weight:600}
-@media (max-width:880px){.visit .grid{grid-template-columns:1fr}}
+.visit{background:var(--card);border-top:1px solid var(--line)}
+.visit .grid{display:grid;grid-template-columns:5fr 7fr;gap:64px;margin-top:40px}
+.hours{width:100%;border-collapse:collapse;font-size:15px}
+.hours td{padding:12px 8px;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;color:var(--text-2)}
+.hours tr.is-today td{background:var(--raised);font-weight:500;color:var(--text)}
+.hours tr.is-today td:first-child{border-radius:8px 0 0 8px}
+.hours tr.is-today td:last-child{border-radius:0 8px 8px 0}
+.hours tr.closed td:last-child{color:var(--muted)}
+.visit address{font-style:normal;color:var(--text-2);margin-top:32px;line-height:1.7}
+.visit address b{color:var(--text);font-weight:500}
+.map{border-radius:16px;overflow:hidden;border:1px solid var(--line);min-height:420px;background:var(--raised)}
+.map iframe{width:100%;height:100%;min-height:420px;border:0;display:block;filter:saturate(.75)}
+@media (max-width:880px){.visit .grid{grid-template-columns:1fr;gap:32px}.map,.map iframe{min-height:300px}}
 
-footer{background:var(--ink);color:#B9B3A6;padding:3rem 0;font-size:.85rem}
-footer .wrap{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap}
-footer .brand .name{color:#fff}
-footer .brand .sub{color:#8E887C}
+footer{background:var(--text);color:#b3aa9c;padding:48px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer b{color:#f2ede4;font-weight:500;display:block;font-size:16px;margin-bottom:4px}
 
 .mbar{display:none}
 @media (max-width:700px){
-  .mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;bottom:0;left:0;right:0;z-index:50;background:var(--ivory);border-top:1px solid var(--line)}
-  .mbar a{padding:1rem;text-align:center;font-weight:600;text-decoration:none;font-size:.95rem}
-  .mbar a:last-child{background:var(--sage);color:#fff}
-  body{padding-bottom:3.4rem}
+  section{padding:64px 0}
+  .hero{min-height:0;display:block}
+  .hero>img{position:relative;height:300px;object-position:70% 50%}
+  .hero::after{display:none}
+  .hero .wrap{padding:32px 0 88px}
+  .hero h1{font-size:40px}
+  .hero p{font-size:17px}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;bottom:0;left:0;right:0;z-index:50;background:var(--bg);border-top:1px solid var(--line);padding:8px 12px calc(8px + env(safe-area-inset-bottom))}
+  .mbar a{height:44px;display:flex;align-items:center;justify-content:center;border-radius:8px;font-weight:500;text-decoration:none;font-size:15px;border:1px solid var(--line-2);background:var(--card)}
+  .mbar a:last-child{background:var(--accent);color:#fff;border-color:var(--accent)}
+  body{padding-bottom:64px}
   .nav .actions .btn{display:none}
+  .quote{padding-bottom:64px}
 }
-.reveal{opacity:0;transform:translateY(16px);transition:opacity .8s ease,transform .8s ease}
-.reveal.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 
-<div class="concept"><b>Homepage concept</b> prepared for Dr. Fred Leahy by Mullins Digital. Photography shown is placeholder.</div>
+<div class="concept">Homepage concept prepared for Dr. Fred Leahy by Mullins Digital. Photos are placeholders.</div>
 
-<div class="util">
+<header class="nav">
   <div class="wrap">
-    <span>69 S Martine Ave, Fanwood, NJ 07023</span>
-    <span><span class="open">Welcoming new patients</span> &nbsp;·&nbsp; <a href="tel:9088892242">908-889-2242</a></span>
-  </div>
-</div>
-
-<header class="nav" id="nav">
-  <div class="wrap">
-    <a href="#" class="brand" aria-label="Fanwood Dental Group home">
-      <span class="name">Fanwood Dental Group</span>
-      <span class="sub">Family &amp; Cosmetic Dentistry</span>
-    </a>
+    <a href="#" class="brand" aria-label="Fanwood Dental Group home">Fanwood Dental Group</a>
     <nav aria-label="Main">
       <ul>
         <li><a href="#services">Services</a></li>
-        <li><a href="#doctor">Our Dentists</a></li>
-        <li><a href="#new-patients">New Patients</a></li>
-        <li><a href="#visit">Visit</a></li>
+        <li><a href="#doctor">Dr. Leahy</a></li>
+        <li><a href="#new-patients">New patients</a></li>
+        <li><a href="#visit">Hours and directions</a></li>
       </ul>
     </nav>
     <div class="actions">
-      <a class="phone" href="tel:9088892242">908-889-2242</a>
-      <a class="btn btn-primary" href="#book">Book a visit</a>
+      <a class="phone tnum" href="tel:9088892242">908-889-2242</a>
+      <a class="btn btn-primary" href="#book">Request a visit</a>
     </div>
   </div>
 </header>
 
 <main>
-<section class="hero" aria-labelledby="hero-title">
-  <div class="wrap hero-grid">
-    <div>
-      <span class="eyebrow">Fanwood, New Jersey</span>
-      <h1 id="hero-title">Your hometown dentist, <em>right on Martine Avenue.</em></h1>
-      <p class="lede">Gentle, unhurried care for the whole family from a dentist who grew up in this community. New patients are always welcome.</p>
-      <div class="ctas">
-        <a class="btn btn-primary" href="#book">Request an appointment <span aria-hidden="true">→</span></a>
-        <a class="btn btn-ghost" href="tel:9088892242">Call 908-889-2242</a>
-      </div>
-      <div class="facts">
-        <div><strong>All ages</strong>Kids through grandparents</div>
-        <div><strong>Evenings</strong>Until 8 PM Mon &amp; Wed</div>
-        <div><strong>Saturdays</strong>Morning hours</div>
-      </div>
-    </div>
-    <div class="hero-media">
-      <img src="assets/hero-operatory.webp" alt="A bright treatment room with a sage dental chair, oak cabinetry and a window onto leafy trees" width="1672" height="941">
-      <div class="hero-tag"><b>Invisalign Premier Provider</b>Clear aligners for teens and adults</div>
+<section class="hero" aria-labelledby="hero-title" style="padding:0">
+  <img src="assets/hero-operatory.webp" alt="A bright treatment room with a sage dental chair, oak cabinetry and a window onto leafy trees" width="1672" height="941" fetchpriority="high">
+  <div class="wrap">
+    <h1 id="hero-title">Family dentistry on Martine Avenue</h1>
+    <p>Dr. Fred Leahy has cared for Fanwood families for more than twenty years. Checkups, Invisalign, implants and everything in between, close to home.</p>
+    <div class="ctas">
+      <a class="btn btn-primary" href="#book">Request an appointment</a>
+      <a class="btn btn-secondary tnum" href="tel:9088892242">Call 908-889-2242</a>
     </div>
   </div>
 </section>
 
-<div class="band" aria-label="Practice highlights">
+<div class="today" aria-label="Today at the office">
   <div class="wrap">
-    <div class="cell"><div class="k">Insurance</div><div class="v">Delta Dental, Horizon, Cigna</div></div>
-    <div class="cell"><div class="k">Financing</div><div class="v">CareCredit &amp; payment plans</div></div>
-    <div class="cell"><div class="k">Emergencies</div><div class="v">Call us first, we will help</div></div>
-    <div class="cell"><div class="k">Location</div><div class="v">Downtown Fanwood</div></div>
+    <div class="card">
+      <div class="cell">
+        <div class="lbl" id="todayLbl">Today</div>
+        <div class="status"><span class="dot" id="todayDot"></span><span id="todayStatus" class="tnum">Open today</span></div>
+        <div class="sub tnum" id="todayNext">Evenings until 8 PM on Monday and Wednesday</div>
+      </div>
+      <div class="cell"><div class="lbl">New patients</div><div class="val">Welcome, all ages</div><div class="sub">Kids through grandparents</div></div>
+      <div class="cell"><div class="lbl">Insurance</div><div class="val">Delta Dental, Horizon, Cigna</div><div class="sub">We file claims for you</div></div>
+      <div class="cell"><div class="lbl">Find us</div><div class="val">69 S Martine Ave</div><div class="sub"><a href="#visit">Directions</a></div></div>
+    </div>
   </div>
 </div>
 
 <section class="welcome">
   <div class="wrap grid">
-    <img class="reveal" src="assets/welcome-desk.webp" alt="The welcoming front desk and waiting area of the practice" width="1400" height="1050" loading="lazy">
-    <div class="reveal">
-      <span class="eyebrow">Welcome</span>
-      <h2>A practice built on relationships, not appointments.</h2>
-      <p>At Fanwood Dental Group we keep things personal. You will see the same friendly faces, get clear answers about your options, and never feel rushed out of the chair.</p>
-      <p>We look after families across Fanwood, Scotch Plains, Westfield and the surrounding towns, from a child's first cleaning to implants and smile makeovers.</p>
-      <p class="sig">Dr. Fred Leahy</p>
+    <img src="assets/welcome-desk.webp" alt="The front desk and waiting area of the practice" width="1400" height="1050" loading="lazy">
+    <div>
+      <span class="kicker">About the practice</span>
+      <h2>The same faces, visit after visit</h2>
+      <p>At Fanwood Dental Group you see the same familiar team each time. You get clear answers about your options and enough time in the chair to ask questions.</p>
+      <p>We look after families from Fanwood, Scotch Plains, Westfield and nearby towns, from a child's first cleaning to implants and cosmetic work.</p>
     </div>
   </div>
 </section>
 
 <section class="services" id="services" aria-labelledby="svc-title">
-  <div class="wrap">
-    <div class="head">
-      <div><span class="eyebrow">What we do</span><h2 id="svc-title" style="margin-top:1rem">Complete care under one roof.</h2></div>
-      <p>From routine checkups to restoring a smile, most of what your family needs happens right here.</p>
+  <div class="wrap grid">
+    <div class="intro">
+      <span class="kicker">Services</span>
+      <h2 id="svc-title">Most of what your family needs, in one office</h2>
+      <p>Routine care, repairs and cosmetic work, planned with you and explained in plain language.</p>
+      <div class="feature">
+        <img src="assets/care-detail.webp" alt="A hygienist's gloved hands arranging dental instruments on a linen tray" width="1000" height="744">
+        <div><b>Invisalign Premier Provider</b><span>Clear aligners for teens and adults</span></div>
+      </div>
     </div>
-    <div class="svc">
-      <a href="#book"><span class="n">01</span><h3>Cleanings &amp; Checkups</h3><p>Preventive visits, exams, x-rays and gum health for every age.</p><span class="arrow" aria-hidden="true">→</span></a>
-      <a href="#book"><span class="n">02</span><h3>Invisalign</h3><p>Straighter teeth with clear, removable aligners from a Premier Provider.</p><span class="arrow" aria-hidden="true">→</span></a>
-      <a href="#book"><span class="n">03</span><h3>Dental Implants</h3><p>Natural-looking implant restorations to replace missing teeth.</p><span class="arrow" aria-hidden="true">→</span></a>
-      <a href="#book"><span class="n">04</span><h3>Crowns &amp; Bridges</h3><p>Strong, natural-looking restorations that last.</p><span class="arrow" aria-hidden="true">→</span></a>
-      <a href="#book"><span class="n">05</span><h3>Cosmetic Dentistry</h3><p>Whitening, veneers, bonding and contouring.</p><span class="arrow" aria-hidden="true">→</span></a>
-      <a href="#book"><span class="n">06</span><h3>Root Canals &amp; Extractions</h3><p>Relief from tooth pain, handled calmly and gently.</p><span class="arrow" aria-hidden="true">→</span></a>
-    </div>
+    <ul class="svc">
+      <li><a href="#book"><h3>Cleanings and checkups</h3><p>Exams, x-rays and gum care for every age</p><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="#book"><h3>Invisalign</h3><p>Straighter teeth with clear, removable aligners</p><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="#book"><h3>Dental implants</h3><p>Implant restorations that replace missing teeth</p><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="#book"><h3>Crowns and bridges</h3><p>Strong restorations that match your other teeth</p><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="#book"><h3>Cosmetic dentistry</h3><p>Whitening, veneers, bonding and contouring</p><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="#book"><h3>Root canals and extractions</h3><p>Relief from tooth pain, including wisdom teeth</p><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="#book"><h3>Gum therapy</h3><p>Treatment for bleeding gums and gum disease</p><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="tel:9088892242"><h3>Dental emergencies</h3><p>Call us first and we will help you sort out next steps</p><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+    </ul>
   </div>
 </section>
 
 <section class="doctor" id="doctor" aria-labelledby="doc-title">
   <div class="wrap grid">
-    <div class="portrait reveal">
-      <span class="note">Portrait coming soon</span>
-      <span class="who">Dr. Fred Leahy, DDS</span>
+    <div>
+      <span class="kicker">Meet Dr. Leahy</span>
+      <h2 id="doc-title">He grew up in Fanwood and chose to practice here</h2>
+      <p>Dr. Leahy studied chemistry at Emory University and earned his dental degree at the Emory University School of Dentistry in Atlanta. He came home to Fanwood, joined this practice as an associate, became a partner, and has cared for the community for more than two decades.</p>
+      <p>He handles all aspects of family and cosmetic dentistry, including implant restoration, root canals, gum therapy and wisdom tooth removal. Outside the office you may know him from the YMCA board or the Fanwood Recreation Commission.</p>
+      <p class="sign">Fred Leahy, DDS<span>Owner, Fanwood Dental Group</span></p>
     </div>
-    <div class="reveal">
-      <span class="eyebrow">Meet your dentist</span>
-      <h2 id="doc-title">He grew up here. He chose to practice here.</h2>
-      <p>Dr. Leahy studied chemistry at Emory University and earned his dental degree at the Emory University School of Dentistry in Atlanta. Then he came home to Fanwood, first as an associate and then as a partner, and has cared for this community for more than two decades.</p>
-      <p>He handles all aspects of family and cosmetic dentistry, including implant restoration, root canals, gum therapy and wisdom tooth removal.</p>
+    <div>
       <div class="creds">
+        <div><b>Emory University School of Dentistry</b><span>Doctor of Dental Surgery</span></div>
         <div><b>Invisalign Premier Provider</b><span>Clear aligner therapy</span></div>
         <div><b>Top Doc</b><span>Children's Health Magazine</span></div>
         <div><b>Fanwood Scotch Plains YMCA</b><span>Board of Directors</span></div>
         <div><b>Fanwood Recreation Commission</b><span>Longtime chair</span></div>
       </div>
-      <div class="next">
-        <span class="eyebrow">Growing our team</span>
-        <p>We are welcoming a new dentist to the practice, so more appointment times are available for new patients and families.</p>
+      <div class="team-note">
+        <b>A new dentist is joining the practice</b>
+        <p>More appointment times are opening for new patients and families.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="bleed" aria-label="Patient story">
-  <img src="assets/care-detail.webp" alt="A hygienist's gloved hands arranging dental instruments on a linen tray" width="1000" height="744">
-  <blockquote>
-    <p>"Been going to Fanwood Dental for over 25 years and they are the best. Very professional, always there for you if you have an emergency."</p>
-    <cite>Stephen C., longtime patient</cite>
-  </blockquote>
+<section class="quote" aria-label="Patient review">
+  <div class="wrap">
+    <figure>
+      <figcaption class="who"><b>Stephen C.</b>Patient for more than 25 years</figcaption>
+      <blockquote>"Been going to Fanwood Dental for over 25 years and they are the best. Very professional, always there for you if you have an emergency."</blockquote>
+    </figure>
+  </div>
 </section>
 
 <section class="np" id="new-patients" aria-labelledby="np-title">
   <div class="wrap grid">
     <div>
-      <span class="eyebrow">New patients</span>
-      <h2 id="np-title" style="margin-top:1rem">Getting started is simple.</h2>
+      <span class="kicker">New patients</span>
+      <h2 id="np-title">Your first visit, step by step</h2>
       <ol class="steps">
-        <li><div><b>Request a time online or call</b><span>Pick the days that work for you and we will call to confirm.</span></div></li>
-        <li><div><b>Fill out your forms from home</b><span>Secure digital paperwork, so no clipboard in the waiting room.</span></div></li>
-        <li><div><b>Your first visit</b><span>A full exam, x-rays, a cleaning, and a clear plan in plain language.</span></div></li>
+        <li><span class="n tnum">1</span><div><b>Request a time online or call</b><span>Tell us the days that work and our front desk calls to confirm</span></div></li>
+        <li><span class="n tnum">2</span><div><b>Fill out your forms at home</b><span>Secure digital paperwork, so there is no clipboard in the waiting room</span></div></li>
+        <li><span class="n tnum">3</span><div><b>Meet Dr. Leahy</b><span>A full exam, x-rays, a cleaning and a clear plan in plain language</span></div></li>
       </ol>
     </div>
     <div class="ins">
-      <h3>Insurance &amp; payment</h3>
-      <p>We accept most traditional dental insurance and are happy to file your claims for you. Call us and we will verify your plan before you come in.</p>
-      <div class="chips"><span>Delta Dental of NJ</span><span>Horizon BCBS</span><span>Cigna</span><span>CareCredit</span><span>Flexible payment plans</span></div>
-      <a class="btn" href="tel:9088892242">Check my coverage</a>
+      <h3>Insurance and payment</h3>
+      <p>We accept most traditional dental insurance and file claims for you. Call and we will check your plan before your visit.</p>
+      <ul>
+        <li>Delta Dental of New Jersey <span>Accepted</span></li>
+        <li>Horizon Blue Cross Blue Shield <span>Accepted</span></li>
+        <li>Cigna <span>Accepted</span></li>
+        <li>CareCredit <span>Financing</span></li>
+      </ul>
+      <a class="btn btn-secondary" href="tel:9088892242">Check my coverage</a>
     </div>
   </div>
 </section>
@@ -344,19 +351,19 @@ footer .brand .sub{color:#8E887C}
 <section class="book" id="book" aria-labelledby="book-title">
   <div class="wrap grid">
     <div>
-      <span class="eyebrow">Book a visit</span>
-      <h2 id="book-title" style="margin-top:1rem">Request an appointment.</h2>
-      <p class="sub">Tell us a little about what you need and our front desk will reach out to confirm a time. Prefer to talk? Call <a href="tel:9088892242">908-889-2242</a>.</p>
+      <span class="kicker">Appointments</span>
+      <h2 id="book-title">Request an appointment</h2>
+      <p class="sub">Tell us what you need and our front desk will call to confirm a time. You can also call us at <a href="tel:9088892242" class="tnum">908-889-2242</a>.</p>
     </div>
     <form id="bookForm" novalidate>
       <div><label for="fn">Full name</label><input id="fn" name="name" autocomplete="name" required></div>
       <div><label for="ph">Phone</label><input id="ph" name="phone" type="tel" autocomplete="tel" required></div>
       <div><label for="em">Email</label><input id="em" name="email" type="email" autocomplete="email"></div>
       <div><label for="rs">Reason for visit</label>
-        <select id="rs" name="reason"><option>New patient checkup &amp; cleaning</option><option>Tooth pain or emergency</option><option>Invisalign consultation</option><option>Implants or crowns</option><option>Cosmetic consultation</option><option>Something else</option></select></div>
-      <div class="full"><label for="dy">Best days for you</label><input id="dy" name="days" placeholder="e.g. Monday evenings or Saturday morning"></div>
-      <div class="full"><button class="btn btn-primary" type="submit">Send request <span aria-hidden="true">→</span></button></div>
-      <p class="fine full">Please do not include medical details here. We will cover those privately when we call.</p>
+        <select id="rs" name="reason"><option>New patient checkup and cleaning</option><option>Tooth pain or emergency</option><option>Invisalign consultation</option><option>Implants or crowns</option><option>Cosmetic consultation</option><option>Something else</option></select></div>
+      <div class="full"><label for="dy">Best days for you</label><input id="dy" name="days" placeholder="Monday evening or Saturday morning"></div>
+      <div class="full"><button class="btn btn-primary" type="submit">Send request</button></div>
+      <p class="fine full">Please leave out medical details. We will go over those privately when we call.</p>
       <div class="ok full" id="ok" role="status">Thanks. This is a concept preview, so nothing was sent. On the live site, the front desk is notified right away.</div>
     </form>
   </div>
@@ -364,28 +371,23 @@ footer .brand .sub{color:#8E887C}
 
 <section class="visit" id="visit" aria-labelledby="visit-title">
   <div class="wrap">
-    <span class="eyebrow">Visit us</span>
-    <h2 id="visit-title" style="margin:1rem 0 2.5rem">On South Martine Avenue, in the heart of Fanwood.</h2>
+    <span class="kicker">Hours and directions</span>
+    <h2 id="visit-title">On South Martine Avenue in downtown Fanwood</h2>
     <div class="grid">
       <div>
-        <h3>Office hours</h3>
-        <table class="hours">
-          <tr><td>Monday</td><td>8:00 AM – 8:00 PM</td></tr>
-          <tr><td>Tuesday</td><td>8:30 AM – 5:30 PM</td></tr>
-          <tr><td>Wednesday</td><td>8:00 AM – 8:00 PM</td></tr>
-          <tr class="closed"><td>Thursday</td><td>Closed</td></tr>
-          <tr><td>Friday</td><td>8:30 AM – 4:00 PM</td></tr>
-          <tr><td>Saturday</td><td>8:00 AM – 12:00 PM</td></tr>
-          <tr class="closed"><td>Sunday</td><td>Closed</td></tr>
+        <table class="hours tnum" id="hours">
+          <tr data-d="1"><td>Monday</td><td>8:00 AM to 8:00 PM</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>8:30 AM to 5:30 PM</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>8:00 AM to 8:00 PM</td></tr>
+          <tr data-d="4" class="closed"><td>Thursday</td><td>Closed</td></tr>
+          <tr data-d="5"><td>Friday</td><td>8:30 AM to 4:00 PM</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>8:00 AM to 12:00 PM</td></tr>
+          <tr data-d="0" class="closed"><td>Sunday</td><td>Closed</td></tr>
         </table>
+        <address><b>Fanwood Dental Group</b><br>69 S Martine Ave, Fanwood, NJ 07023<br><a href="tel:9088892242" class="tnum">908-889-2242</a> &middot; <a href="https://maps.google.com/?q=69+S+Martine+Ave+Fanwood+NJ+07023">Get directions</a></address>
       </div>
-      <div>
-        <h3>Find us</h3>
-        <address><b>Fanwood Dental Group</b><br>69 S Martine Ave<br>Fanwood, NJ 07023<br><a href="https://maps.google.com/?q=69+S+Martine+Ave+Fanwood+NJ+07023">Get directions</a></address>
-      </div>
-      <div>
-        <h3>Get in touch</h3>
-        <address><b>Phone</b><br><a href="tel:9088892242">908-889-2242</a><br><br><b>Serving</b><br>Fanwood, Scotch Plains, Westfield, Plainfield, Mountainside and nearby towns</address>
+      <div class="map">
+        <iframe title="Map showing Fanwood Dental Group at 69 S Martine Ave" src="https://maps.google.com/maps?q=69%20S%20Martine%20Ave%2C%20Fanwood%2C%20NJ%2007023&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
       </div>
     </div>
   </div>
@@ -394,19 +396,32 @@ footer .brand .sub{color:#8E887C}
 
 <footer>
   <div class="wrap">
-    <div class="brand"><span class="name">Fanwood Dental Group</span><span class="sub">69 S Martine Ave · Fanwood, NJ</span></div>
-    <div>© 2026 Fanwood Dental Group, LLC · Privacy · Accessibility</div>
+    <div><b>Fanwood Dental Group</b>69 S Martine Ave, Fanwood, NJ 07023 &middot; 908-889-2242</div>
+    <div>&copy; 2026 Fanwood Dental Group, LLC &middot; Privacy &middot; Accessibility</div>
   </div>
 </footer>
 
-<div class="mbar"><a href="tel:9088892242">Call</a><a href="#book">Book a visit</a></div>
+<div class="mbar"><a href="tel:9088892242">Call</a><a href="#book">Request a visit</a></div>
 
 <script>
-const nav=document.getElementById('nav');
-addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>10),{passive:true});
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-document.getElementById('bookForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').style.display='block'});
+(function(){
+  // Hours in minutes from midnight, keyed by weekday (0 = Sunday)
+  var H={0:null,1:[480,1200],2:[510,1050],3:[480,1200],4:null,5:[510,960],6:[480,720]};
+  var names=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  function fmt(m){var h=Math.floor(m/60),mi=m%60,ap=h>=12?'PM':'AM';h=h%12||12;return h+(mi?':'+String(mi).padStart(2,'0'):'')+' '+ap}
+  var parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+  var wd={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[parts.find(function(p){return p.type==='weekday'}).value];
+  var hr=+parts.find(function(p){return p.type==='hour'}).value%24, mn=+parts.find(function(p){return p.type==='minute'}).value, now=hr*60+mn;
+  var row=document.querySelector('#hours tr[data-d="'+wd+'"]'); if(row) row.classList.add('is-today');
+  var st=document.getElementById('todayStatus'), dot=document.getElementById('todayDot'), nx=document.getElementById('todayNext');
+  document.getElementById('todayLbl').textContent=names[wd];
+  function nextOpen(){for(var i=1;i<=7;i++){var d=(wd+i)%7;if(H[d])return (i===1?'tomorrow':names[d])+' at '+fmt(H[d][0])}}
+  var t=H[wd];
+  if(t&&now>=t[0]&&now<t[1]){st.textContent='Open until '+fmt(t[1]);nx.textContent='Call 908-889-2242 with any questions';}
+  else if(t&&now<t[0]){dot.classList.add('closed');st.textContent='Opens at '+fmt(t[0]);nx.textContent='Requests are answered when we open';}
+  else{dot.classList.add('closed');st.textContent='Closed now';nx.textContent='Opens '+nextOpen();}
+  document.getElementById('bookForm').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block'});
+})();
 </script>
 </body>
 </html>
