@@ -9,7 +9,7 @@
 <meta property="og:description" content="Hometown family dentistry on South Martine Avenue. Now welcoming new patients.">
 <meta property="og:image" content="assets/hero-operatory.webp">
 <link rel="preconnect" href="https://api.fontshare.com">
-<link href="https://api.fontshare.com/v2/css?f[]=gambetta@400,500,600,400i&f[]=switzer@400,500,600&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=gambetta@400,500,600,400i&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/hero-operatory.webp">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Dentist","name":"Fanwood Dental Group","telephone":"+1-908-889-2242","address":{"@type":"PostalAddress","streetAddress":"69 S Martine Ave","addressLocality":"Fanwood","addressRegion":"NJ","postalCode":"07023","addressCountry":"US"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Wednesday"],"opens":"08:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Tuesday","opens":"08:30","closes":"17:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"08:30","closes":"16:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:00","closes":"12:00"}],"employee":{"@type":"Person","name":"Dr. Fred Leahy, DDS"}}
@@ -19,7 +19,7 @@
   --ivory:#F6F2EA; --paper:#FBF9F4; --ink:#1D2623; --muted:#5D6762; --line:#DDD6C8;
   --sage:#3F5A4E; --sage-deep:#2C4238; --sage-soft:#E4EAE3; --oak:#A87B4F;
   --display:'Gambetta', 'Iowan Old Style', Georgia, serif;
-  --body:'Switzer', 'Helvetica Neue', Arial, sans-serif;
+  --body:'Satoshi', 'Helvetica Neue', Arial, sans-serif;
   --wrap:min(1200px, 100% - clamp(2.5rem, 6vw, 6rem));
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -73,9 +73,9 @@ header.nav.scrolled{border-color:var(--line)}
 .hero .facts strong{display:block;font-family:var(--display);font-size:1.5rem;font-weight:500;color:var(--ink)}
 .hero-media{position:relative;border-radius:220px 220px 6px 6px;overflow:hidden;aspect-ratio:4/5}
 .hero-media img{width:100%;height:100%;object-fit:cover;object-position:35% center}
-.hero-tag{position:absolute;left:-1.5rem;bottom:2.2rem;background:var(--paper);padding:1rem 1.2rem;border-radius:6px;box-shadow:0 12px 30px rgba(29,38,35,.12);font-size:.85rem;max-width:230px}
+.hero-tag{position:absolute;left:1.2rem;bottom:2.2rem;background:var(--paper);padding:1rem 1.2rem;border-radius:6px;box-shadow:0 12px 30px rgba(29,38,35,.12);font-size:.85rem;max-width:230px}
 .hero-tag b{display:block;font-family:var(--display);font-size:1.1rem;font-weight:500}
-@media (max-width:880px){.hero-grid{grid-template-columns:1fr}.hero-media{aspect-ratio:5/4;border-radius:160px 160px 6px 6px}.hero-tag{left:1rem}}
+@media (max-width:880px){.hero-grid{grid-template-columns:1fr}.hero-media{aspect-ratio:1/1;border-radius:160px 160px 6px 6px}.hero-tag{left:1rem;bottom:1rem;padding:.7rem .9rem;font-size:.78rem}}
 
 /* band */
 .band{margin-top:clamp(3.5rem,7vw,6rem);background:var(--sage-deep);color:#E8ECE6}
@@ -113,9 +113,9 @@ section{padding:clamp(4rem,9vw,7.5rem) 0}
 
 /* doctor */
 .doctor .grid{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(2rem,6vw,6rem);align-items:start}
-.portrait{background:var(--sage-soft);border-radius:6px;aspect-ratio:4/5;display:flex;flex-direction:column;justify-content:flex-end;padding:2rem;position:relative;overflow:hidden}
-.portrait::before{content:"FL";position:absolute;top:1.2rem;right:1.6rem;font-family:var(--display);font-size:9rem;line-height:1;color:rgba(63,90,78,.12)}
-.portrait .note{font-size:.8rem;color:var(--sage);letter-spacing:.06em}
+.portrait{background:var(--sage-deep);color:#fff;border-radius:6px;aspect-ratio:1/1;position:sticky;top:7rem;display:flex;flex-direction:column;justify-content:flex-end;padding:2rem;position:relative;overflow:hidden}
+.portrait::before{content:"FL";position:absolute;top:1.2rem;right:1.6rem;font-family:var(--display);font-size:9rem;line-height:1;color:rgba(255,255,255,.08)}
+.portrait .note{font-size:.8rem;color:#B9C7BE;letter-spacing:.06em}
 .portrait .who{font-family:var(--display);font-size:2rem;margin-top:.3rem}
 .doctor h2{margin:1rem 0 1.4rem}
 .doctor p{color:var(--muted);margin-bottom:1rem;max-width:56ch}
@@ -126,7 +126,7 @@ section{padding:clamp(4rem,9vw,7.5rem) 0}
 .next{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:1.4rem 1.6rem;margin-top:1.4rem}
 .next .eyebrow{color:var(--oak)}
 .next p{margin:.4rem 0 0}
-@media (max-width:880px){.doctor .grid{grid-template-columns:1fr}.portrait{aspect-ratio:5/4}}
+@media (max-width:880px){.doctor .grid{grid-template-columns:1fr}.portrait{aspect-ratio:auto;min-height:220px;position:relative;top:0}}
 
 /* full bleed */
 .bleed{padding:0;position:relative}
@@ -314,7 +314,7 @@ footer .brand .sub{color:#8E887C}
 </section>
 
 <section class="bleed" aria-label="Patient story">
-  <img src="assets/care-detail.webp" alt="A hygienist's gloved hands arranging dental instruments on a linen tray" loading="lazy" width="1000" height="744">
+  <img src="assets/care-detail.webp" alt="A hygienist's gloved hands arranging dental instruments on a linen tray" width="1000" height="744">
   <blockquote>
     <p>"Been going to Fanwood Dental for over 25 years and they are the best. Very professional, always there for you if you have an emergency."</p>
     <cite>Stephen C., longtime patient</cite>
